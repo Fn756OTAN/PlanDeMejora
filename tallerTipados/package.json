@@ -1,0 +1,27 @@
+{
+  "name": "tallertipados",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node src/GestorDeTareas.ts",
+    "ran": "ts-node src/trasaccion.ts",
+    "into": "ts-node src/notificacion.ts",
+    "dark": "ts-node src/dinamico.ts",
+    "primo": "ts-node src/cambio.ts",
+    "cal": "ts-node src/cali.ts",
+    "ivento": "ts-node src/inven.ts",
+    "filter": "ts-node src/filtro.ts",
+    "dad": "ts-node src/unidad.ts",
+    "pago": "ts-node src/pay.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/node": "^24.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
